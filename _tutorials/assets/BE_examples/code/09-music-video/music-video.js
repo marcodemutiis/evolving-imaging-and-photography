@@ -22,7 +22,7 @@ function startMusicVideo() {
   // ---- What the page gives us ---------------------------------------------
   const images = [...document.querySelectorAll("img")];
   const headlines = [...document.querySelectorAll("h1, h2, h3")];
-  const words = ["LOOK AGAIN CLOSER SCROLL BELIEVE NOTHING"];
+  const words = ["LOOK", "AGAIN", "CLOSER", "SCROLL", "BELIEVE", "NOTHING"];
 
   // ---- The score -------------------------------------------------------
   // From which beat on, which effect plays. 16 beats = 8 seconds at 120 BPM.
