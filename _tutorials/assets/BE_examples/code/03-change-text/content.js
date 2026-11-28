@@ -9,7 +9,16 @@ const swaps = {
 // We only change the *text* of the page, never its HTML code.
 // A TreeWalker visits every piece of text on the page, one by one,
 // so links, buttons and layout stay as they are.
-const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+// Pages also keep code inside <script> and <style> tags; that is text too,
+// but changing it breaks the page, so the filter skips it.
+const skip = ["SCRIPT", "STYLE", "NOSCRIPT", "TEXTAREA"];
+
+const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+  acceptNode: (node) =>
+    skip.includes(node.parentElement?.tagName)
+      ? NodeFilter.FILTER_REJECT
+      : NodeFilter.FILTER_ACCEPT,
+});
 
 while (walker.nextNode()) {
   const textNode = walker.currentNode;
@@ -26,7 +35,10 @@ while (walker.nextNode()) {
     });
   }
 
-  textNode.nodeValue = text;
+  // Only write back if something actually changed
+  if (text !== textNode.nodeValue) {
+    textNode.nodeValue = text;
+  }
 }
 
 // Part 2: add our own paragraph
