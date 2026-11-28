@@ -1,11 +1,14 @@
 ---
 title: "Browser Extensions"
 title_de: "Browser Extensions"
-description: "Change any web page from inside the browser: nine small Chrome extensions, from a red background to a music video."
-description_de: "Jede Webseite direkt im Browser verändern: neun kleine Chrome-Extensions, vom roten Hintergrund bis zum Musikvideo."
+description: "Change any web page from inside the browser: ten small Chrome extensions, from a red background to a music video."
+description_de: "Jede Webseite direkt im Browser verändern: zehn kleine Chrome-Extensions, vom roten Hintergrund bis zum Musikvideo."
 order: 9
 published: true
 ---
+
+<!--examples: https://docs.google.com/document/d/1AKkm0FaDOA_X2KPPjugay778GXnsdFOROzxtuu1Z7Nk/edit?tab=t.0-->
+
 
 <div class="lang-en" markdown="1">
 
@@ -13,7 +16,7 @@ published: true
 
 A browser extension is a small program that sits between you and every website you visit. It can read a page, change it, add to it or hide parts of it, before you see it. Ad blockers, translators and password managers are extensions, and so are artworks that rewrite the web, such as Dina Kelberman's *Discernment.crx* (2020).
 
-This tutorial walks through nine examples. Each one is a folder of two or three files: a `manifest.json` that tells Chrome what the extension is and where it runs, and a script or stylesheet that Chrome adds to the page.
+This tutorial walks through ten examples. Each one is a folder of two or three files: a `manifest.json` that tells Chrome what the extension is and where it runs, and a script or stylesheet that Chrome adds to the page.
 
 By the end of the tutorial you will be able to:
 
@@ -90,107 +93,127 @@ The same idea in JavaScript, which lets us do things over time: the page turns u
 
 *Try:* replace the rotation with one of the other transforms listed at the end of the script.
 
+**03 Change text**
+
+![The test page with words swapped and a magenta paragraph added]({{ site.baseurl }}/tutorials/assets/BE_03-change-text.jpg)
+
+Swaps words on every page and adds paragraphs of its own. A `TreeWalker` visits each piece of text on the page one by one, so the words change while links and layout stay intact. Then a new `<p>` is inserted after every third paragraph of the page.
+
+`manifest.json`
+```json
+{% include_relative assets/BE_examples/code/03-change-text/manifest.json %}
+```
+
+`content.js`
+```js
+{% include_relative assets/BE_examples/code/03-change-text/content.js %}
+```
+
+[Download 03-change-text.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/03-change-text.zip)
+
+*Try:* add your own pairs to `swaps`. Which single word, once swapped, most changes how you read a news site?
+
 ***
 
 ## Replacing images and media
 
 To use our own files in a page, the extension has to share them: the `assets` folder is listed under `"web_accessible_resources"` in `manifest.json`, and `chrome.runtime.getURL()` turns a file name into an address the page can load. To use your own image, sound or video, replace the file in `assets` with one of the same name.
 
-**03 Background image**
+**04 Background image**
 
-![The test page in front of a striped background image]({{ site.baseurl }}/tutorials/assets/BE_03-background-image.jpg)
+![The test page in front of a striped background image]({{ site.baseurl }}/tutorials/assets/BE_04-background-image.jpg)
 
 Puts `assets/background.jpg` behind every page.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/03-background-image/manifest.json %}
+{% include_relative assets/BE_examples/code/04-background-image/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/03-background-image/content.js %}
+{% include_relative assets/BE_examples/code/04-background-image/content.js %}
 ```
 
-[Download 03-background-image.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/03-background-image.zip)
+[Download 04-background-image.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/04-background-image.zip)
 
 *Try:* replace `background.jpg` with your own image.
 
-**04 Change images**
+**05 Change images**
 
-![Every image on the test page replaced with the same picture]({{ site.baseurl }}/tutorials/assets/BE_04-change-images.jpg)
+![Every image on the test page replaced with the same picture]({{ site.baseurl }}/tutorials/assets/BE_05-change-images.jpg)
 
 Replaces every image on the page with `assets/replacement.jpg`. Websites keep loading images while you scroll, so a `MutationObserver` runs the replacement again whenever the page changes.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/04-change-images/manifest.json %}
+{% include_relative assets/BE_examples/code/05-change-images/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/04-change-images/content.js %}
+{% include_relative assets/BE_examples/code/05-change-images/content.js %}
 ```
 
-[Download 04-change-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/04-change-images.zip)
+[Download 05-change-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/05-change-images.zip)
 
 *Try:* open a news site and an online shop. On which kind of site does the replacement change the meaning of the page most?
 
-**05 Change videos**
+**06 Change videos**
 
-![A video on the test page replaced with a game-of-life animation]({{ site.baseurl }}/tutorials/assets/BE_05-change-videos.jpg)
+![A video on the test page replaced with a game-of-life animation]({{ site.baseurl }}/tutorials/assets/BE_06-change-videos.jpg)
 
 Replaces video files and YouTube embeds. A `<video>` is a file the page plays itself; a YouTube embed is an `<iframe>`, a window onto a page from youtube.com, so we only need to change its address.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/05-change-videos/manifest.json %}
+{% include_relative assets/BE_examples/code/06-change-videos/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/05-change-videos/content.js %}
+{% include_relative assets/BE_examples/code/06-change-videos/content.js %}
 ```
 
-[Download 05-change-videos.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/05-change-videos.zip)
+[Download 06-change-videos.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/06-change-videos.zip)
 
 *Try:* change `youtubeId` to another video.
 
-**06 Sound on hover**
+**07 Sound on hover**
 
 Plays `assets/sound.mp3` whenever the mouse moves over an image. Browsers block sound until you have clicked on a page once, so click somewhere first.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/06-sound-on-hover/manifest.json %}
+{% include_relative assets/BE_examples/code/07-sound-on-hover/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/06-sound-on-hover/content.js %}
+{% include_relative assets/BE_examples/code/07-sound-on-hover/content.js %}
 ```
 
-[Download 06-sound-on-hover.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/06-sound-on-hover.zip)
+[Download 07-sound-on-hover.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/07-sound-on-hover.zip)
 
 *Try:* switch to the online mp3 in the comment, or change `sound.playbackRate`.
 
-**07 Add images**
+**08 Add images**
 
-![Round coloured images scattered over the test page]({{ site.baseurl }}/tutorials/assets/BE_07-add-images.jpg)
+![Round coloured images scattered over the test page]({{ site.baseurl }}/tutorials/assets/BE_08-add-images.jpg)
 
 Instead of changing what is there, this one adds: 20 images at random positions, on top of everything.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/07-add-images/manifest.json %}
+{% include_relative assets/BE_examples/code/08-add-images/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/07-add-images/content.js %}
+{% include_relative assets/BE_examples/code/08-add-images/content.js %}
 ```
 
-[Download 07-add-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/07-add-images.zip)
+[Download 08-add-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/08-add-images.zip)
 
 *Try:* add your own images to the `assets` folder and to the list.
 
@@ -198,28 +221,28 @@ Instead of changing what is there, this one adds: 20 images at random positions,
 
 ## One website only
 
-**08 Instagram alt text**
+**09 Instagram alt text**
 
-![Instagram posts with their alt text written over the images]({{ site.baseurl }}/tutorials/assets/BE_08-instagram-alt-text.jpg)
+![Instagram posts with their alt text written over the images]({{ site.baseurl }}/tutorials/assets/BE_09-instagram-alt-text.jpg)
 
 This extension only runs on instagram.com, set by `"matches"` in `manifest.json`. Every image on Instagram carries an alt text, a description meant for screen readers, and many are written automatically by Instagram's image recognition. The extension writes that hidden description on top of each image.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/08-instagram-alt-text/manifest.json %}
+{% include_relative assets/BE_examples/code/09-instagram-alt-text/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/08-instagram-alt-text/content.js %}
+{% include_relative assets/BE_examples/code/09-instagram-alt-text/content.js %}
 ```
 
 `style.css`
 ```css
-{% include_relative assets/BE_examples/code/08-instagram-alt-text/style.css %}
+{% include_relative assets/BE_examples/code/09-instagram-alt-text/style.css %}
 ```
 
-[Download 08-instagram-alt-text.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/08-instagram-alt-text.zip)
+[Download 09-instagram-alt-text.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/09-instagram-alt-text.zip)
 
 *Try:* scroll through your feed and read only the labels. What does Instagram see in the images, and what does it leave out?
 
@@ -227,28 +250,28 @@ This extension only runs on instagram.com, set by `"matches"` in `manifest.json`
 
 ## Click to play
 
-**09 Music video**
+**10 Music video**
 
-![The test page during the music video, with headlines replaced by single words]({{ site.baseurl }}/tutorials/assets/BE_09-music-video.jpg)
+![The test page during the music video, with headlines replaced by single words]({{ site.baseurl }}/tutorials/assets/BE_10-music-video.jpg)
 
 Inspired by [Discernment.crx](https://negativland.com/discernment-crx) by Dina Kelberman (2020, music by Negativland). This extension does nothing until you click its icon in the toolbar (pin it in the puzzle-piece menu first). Then it plays a song and changes the page on every beat. A background script waits for the click and loads `music-video.js` into the page. Click again to stop.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/09-music-video/manifest.json %}
+{% include_relative assets/BE_examples/code/10-music-video/manifest.json %}
 ```
 
 `background.js`
 ```js
-{% include_relative assets/BE_examples/code/09-music-video/background.js %}
+{% include_relative assets/BE_examples/code/10-music-video/background.js %}
 ```
 
 `music-video.js`
 ```js
-{% include_relative assets/BE_examples/code/09-music-video/music-video.js %}
+{% include_relative assets/BE_examples/code/10-music-video/music-video.js %}
 ```
 
-[Download 09-music-video.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/09-music-video.zip)
+[Download 10-music-video.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/10-music-video.zip)
 
 *Try:* replace `song.mp3` with your own song, set its `BPM`, and write a new effect for the score.
 
@@ -260,7 +283,7 @@ This tutorial uses Chrome, but the same extension format, called WebExtensions, 
 
 **Browsers built on Chromium** (Microsoft Edge, Brave, Opera, Vivaldi, Arc) use the same engine as Chrome. The example folders load in them without any change: open their extensions page (for example `edge://extensions` or `brave://extensions`), turn on developer mode and load the folder.
 
-**Firefox** uses the same system with a few small differences. Examples 01 to 08 work as they are. For a version that runs in both browsers, the manifest needs at most three additions:
+**Firefox** uses the same system with a few small differences. Examples 01 to 09 work as they are. For a version that runs in both browsers, the manifest needs at most three additions:
 
 ```json
 "background": {
@@ -275,7 +298,7 @@ This tutorial uses Chrome, but the same extension format, called WebExtensions, 
 }
 ```
 
-- `background`: Chrome runs the background script as a *service worker*, Firefox as a script. Listing both lets each browser pick its own. This is only needed for extensions with a background script, like example 09.
+- `background`: Chrome runs the background script as a *service worker*, Firefox as a script. Listing both lets each browser pick its own. This is only needed for extensions with a background script, like example 10.
 - `id`: a name for the extension in the form of an email address. Firefox needs it to publish; it doesn't have to be a real address.
 - `data_collection_permissions`: Firefox asks every new extension to declare whether it collects personal data. Ours don't, so: `"none"`.
 
@@ -296,7 +319,7 @@ Loading an unpacked folder is enough to work on an extension and to show it in c
 3. **Upload.** In the dashboard, click **Add new item** and choose the zip.
 4. **Fill in the listing.** The **Store Listing** tab asks for a description, an icon, screenshots and a category. The **Privacy** tab asks for the extension's *single purpose*, a reason for each permission it uses, and whether it collects user data.
 5. **Choose the visibility.** **Public** extensions can be found by searching the store. **Unlisted** ones can only be installed by people who have the link, which suits student projects or work shown in an exhibition. **Private** ones are limited to chosen testers.
-6. **Submit for review.** Google checks every extension before publishing it. Extensions that run on every website (`"<all_urls>"`, as in examples 01 to 07) get a closer look and can take longer than those limited to one site (example 08) or to a click (example 09, which uses `activeTab`).
+6. **Submit for review.** Google checks every extension before publishing it. Extensions that run on every website (`"<all_urls>"`, as in examples 01 to 08) get a closer look and can take longer than those limited to one site (example 09) or to a click (example 10, which uses `activeTab`).
 
 The store's rules apply to art as well. Ben Grosser's Instagram Demetricator and AdNauseam (see below) were both removed from the Chrome Web Store, and both kept circulating as downloads and in Firefox. An extension doesn't need the store to exist: the download links on this page work the same way.
 
@@ -456,7 +479,7 @@ Not every extension needs to be a major work. These small ones are good models f
 
 Eine Browser-Extension ist ein kleines Programm, das zwischen euch und jeder Website sitzt, die ihr besucht. Sie kann eine Seite lesen, verändern, ergänzen oder Teile davon verstecken, bevor ihr sie seht. Werbeblocker, Übersetzungshilfen und Passwortmanager sind Extensions, ebenso Kunstwerke, die das Web umschreiben, wie Dina Kelbermans *Discernment.crx* (2020).
 
-Dieses Tutorial führt durch neun Beispiele. Jedes ist ein Ordner mit zwei oder drei Dateien: einer `manifest.json`, die Chrome sagt, was die Extension ist und wo sie läuft, und einem Script oder Stylesheet, das Chrome der Seite hinzufügt.
+Dieses Tutorial führt durch zehn Beispiele. Jedes ist ein Ordner mit zwei oder drei Dateien: einer `manifest.json`, die Chrome sagt, was die Extension ist und wo sie läuft, und einem Script oder Stylesheet, das Chrome der Seite hinzufügt.
 
 Am Ende des Tutorials könnt ihr:
 
@@ -533,107 +556,127 @@ Dieselbe Idee in JavaScript, mit dem sich Dinge in der Zeit abspielen lassen: Di
 
 *Probiert aus:* Ersetzt die Drehung durch eine der anderen Transformationen, die am Ende des Scripts aufgelistet sind.
 
+**03 Change text**
+
+![Die Testseite mit ausgetauschten Wörtern und einem hinzugefügten Absatz in Magenta]({{ site.baseurl }}/tutorials/assets/BE_03-change-text.jpg)
+
+Tauscht Wörter auf jeder Seite aus und fügt eigene Absätze hinzu. Ein `TreeWalker` besucht jedes Textstück der Seite einzeln, sodass sich die Wörter ändern, Links und Layout aber erhalten bleiben. Danach wird nach jedem dritten Absatz der Seite ein neues `<p>` eingefügt.
+
+`manifest.json`
+```json
+{% include_relative assets/BE_examples/code/03-change-text/manifest.json %}
+```
+
+`content.js`
+```js
+{% include_relative assets/BE_examples/code/03-change-text/content.js %}
+```
+
+[Download 03-change-text.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/03-change-text.zip)
+
+*Probiert aus:* Ergänzt eigene Paare in `swaps`. Welches einzelne Wort verändert, einmal ausgetauscht, am stärksten, wie ihr eine Nachrichtenseite lest?
+
 ***
 
 ## Bilder und Medien ersetzen
 
 Damit eine Seite unsere eigenen Dateien verwenden kann, muss die Extension sie freigeben: Der Ordner `assets` steht unter `"web_accessible_resources"` in der `manifest.json`, und `chrome.runtime.getURL()` macht aus einem Dateinamen eine Adresse, die die Seite laden kann. Um ein eigenes Bild, einen Sound oder ein Video zu verwenden, ersetzt die Datei in `assets` durch eine mit demselben Namen.
 
-**03 Background image**
+**04 Background image**
 
-![Die Testseite vor einem gestreiften Hintergrundbild]({{ site.baseurl }}/tutorials/assets/BE_03-background-image.jpg)
+![Die Testseite vor einem gestreiften Hintergrundbild]({{ site.baseurl }}/tutorials/assets/BE_04-background-image.jpg)
 
 Legt `assets/background.jpg` hinter jede Seite.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/03-background-image/manifest.json %}
+{% include_relative assets/BE_examples/code/04-background-image/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/03-background-image/content.js %}
+{% include_relative assets/BE_examples/code/04-background-image/content.js %}
 ```
 
-[Download 03-background-image.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/03-background-image.zip)
+[Download 04-background-image.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/04-background-image.zip)
 
 *Probiert aus:* Ersetzt `background.jpg` durch ein eigenes Bild.
 
-**04 Change images**
+**05 Change images**
 
-![Alle Bilder der Testseite durch dasselbe Bild ersetzt]({{ site.baseurl }}/tutorials/assets/BE_04-change-images.jpg)
+![Alle Bilder der Testseite durch dasselbe Bild ersetzt]({{ site.baseurl }}/tutorials/assets/BE_05-change-images.jpg)
 
 Ersetzt jedes Bild auf der Seite durch `assets/replacement.jpg`. Websites laden beim Scrollen laufend neue Bilder nach, deshalb führt ein `MutationObserver` den Austausch jedes Mal erneut aus, wenn sich die Seite verändert.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/04-change-images/manifest.json %}
+{% include_relative assets/BE_examples/code/05-change-images/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/04-change-images/content.js %}
+{% include_relative assets/BE_examples/code/05-change-images/content.js %}
 ```
 
-[Download 04-change-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/04-change-images.zip)
+[Download 05-change-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/05-change-images.zip)
 
 *Probiert aus:* Öffnet eine Nachrichtenseite und einen Onlineshop. Auf welcher Art von Seite verändert der Austausch die Bedeutung am stärksten?
 
-**05 Change videos**
+**06 Change videos**
 
-![Ein Video auf der Testseite, ersetzt durch eine Game-of-Life-Animation]({{ site.baseurl }}/tutorials/assets/BE_05-change-videos.jpg)
+![Ein Video auf der Testseite, ersetzt durch eine Game-of-Life-Animation]({{ site.baseurl }}/tutorials/assets/BE_06-change-videos.jpg)
 
 Ersetzt Videodateien und YouTube-Embeds. Ein `<video>` ist eine Datei, die die Seite selbst abspielt; ein YouTube-Embed ist ein `<iframe>`, ein Fenster auf eine Seite von youtube.com. Wir müssen also nur seine Adresse ändern.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/05-change-videos/manifest.json %}
+{% include_relative assets/BE_examples/code/06-change-videos/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/05-change-videos/content.js %}
+{% include_relative assets/BE_examples/code/06-change-videos/content.js %}
 ```
 
-[Download 05-change-videos.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/05-change-videos.zip)
+[Download 06-change-videos.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/06-change-videos.zip)
 
 *Probiert aus:* Ändert `youtubeId` zu einem anderen Video.
 
-**06 Sound on hover**
+**07 Sound on hover**
 
 Spielt `assets/sound.mp3` ab, sobald die Maus über ein Bild fährt. Browser blockieren Sound, bis ihr einmal auf die Seite geklickt habt, also klickt zuerst irgendwo hin.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/06-sound-on-hover/manifest.json %}
+{% include_relative assets/BE_examples/code/07-sound-on-hover/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/06-sound-on-hover/content.js %}
+{% include_relative assets/BE_examples/code/07-sound-on-hover/content.js %}
 ```
 
-[Download 06-sound-on-hover.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/06-sound-on-hover.zip)
+[Download 07-sound-on-hover.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/07-sound-on-hover.zip)
 
 *Probiert aus:* Wechselt zur Online-mp3 aus dem Kommentar oder ändert `sound.playbackRate`.
 
-**07 Add images**
+**08 Add images**
 
-![Runde farbige Bilder, über die Testseite verstreut]({{ site.baseurl }}/tutorials/assets/BE_07-add-images.jpg)
+![Runde farbige Bilder, über die Testseite verstreut]({{ site.baseurl }}/tutorials/assets/BE_08-add-images.jpg)
 
 Statt Vorhandenes zu verändern, fügt diese Extension etwas hinzu: 20 Bilder an zufälligen Positionen, über allem anderen.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/07-add-images/manifest.json %}
+{% include_relative assets/BE_examples/code/08-add-images/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/07-add-images/content.js %}
+{% include_relative assets/BE_examples/code/08-add-images/content.js %}
 ```
 
-[Download 07-add-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/07-add-images.zip)
+[Download 08-add-images.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/08-add-images.zip)
 
 *Probiert aus:* Legt eigene Bilder in den Ordner `assets` und fügt sie der Liste hinzu.
 
@@ -641,28 +684,28 @@ Statt Vorhandenes zu verändern, fügt diese Extension etwas hinzu: 20 Bilder an
 
 ## Nur eine Website
 
-**08 Instagram alt text**
+**09 Instagram alt text**
 
-![Instagram-Posts mit ihrem Alt-Text über den Bildern]({{ site.baseurl }}/tutorials/assets/BE_08-instagram-alt-text.jpg)
+![Instagram-Posts mit ihrem Alt-Text über den Bildern]({{ site.baseurl }}/tutorials/assets/BE_09-instagram-alt-text.jpg)
 
 Diese Extension läuft nur auf instagram.com, festgelegt durch `"matches"` in der `manifest.json`. Jedes Bild auf Instagram trägt einen Alt-Text, eine Beschreibung für Screenreader, und viele davon schreibt Instagrams Bilderkennung automatisch. Die Extension schreibt diese verborgene Beschreibung über jedes Bild.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/08-instagram-alt-text/manifest.json %}
+{% include_relative assets/BE_examples/code/09-instagram-alt-text/manifest.json %}
 ```
 
 `content.js`
 ```js
-{% include_relative assets/BE_examples/code/08-instagram-alt-text/content.js %}
+{% include_relative assets/BE_examples/code/09-instagram-alt-text/content.js %}
 ```
 
 `style.css`
 ```css
-{% include_relative assets/BE_examples/code/08-instagram-alt-text/style.css %}
+{% include_relative assets/BE_examples/code/09-instagram-alt-text/style.css %}
 ```
 
-[Download 08-instagram-alt-text.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/08-instagram-alt-text.zip)
+[Download 09-instagram-alt-text.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/09-instagram-alt-text.zip)
 
 *Probiert aus:* Scrollt durch euren Feed und lest nur die Beschriftungen. Was sieht Instagram in den Bildern, und was lässt es weg?
 
@@ -670,28 +713,28 @@ Diese Extension läuft nur auf instagram.com, festgelegt durch `"matches"` in de
 
 ## Klick zum Abspielen
 
-**09 Music video**
+**10 Music video**
 
-![Die Testseite während des Musikvideos, Überschriften durch einzelne Wörter ersetzt]({{ site.baseurl }}/tutorials/assets/BE_09-music-video.jpg)
+![Die Testseite während des Musikvideos, Überschriften durch einzelne Wörter ersetzt]({{ site.baseurl }}/tutorials/assets/BE_10-music-video.jpg)
 
 Inspiriert von [Discernment.crx](https://negativland.com/discernment-crx) von Dina Kelberman (2020, Musik von Negativland). Diese Extension tut nichts, bis ihr auf ihr Symbol in der Symbolleiste klickt (heftet sie vorher im Puzzle-Menü an). Dann spielt sie einen Song ab und verändert die Seite auf jedem Beat. Ein Background-Script wartet auf den Klick und lädt `music-video.js` in die Seite. Ein weiterer Klick stoppt das Video.
 
 `manifest.json`
 ```json
-{% include_relative assets/BE_examples/code/09-music-video/manifest.json %}
+{% include_relative assets/BE_examples/code/10-music-video/manifest.json %}
 ```
 
 `background.js`
 ```js
-{% include_relative assets/BE_examples/code/09-music-video/background.js %}
+{% include_relative assets/BE_examples/code/10-music-video/background.js %}
 ```
 
 `music-video.js`
 ```js
-{% include_relative assets/BE_examples/code/09-music-video/music-video.js %}
+{% include_relative assets/BE_examples/code/10-music-video/music-video.js %}
 ```
 
-[Download 09-music-video.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/09-music-video.zip)
+[Download 10-music-video.zip]({{ site.baseurl }}/tutorials/assets/BE_examples/download/10-music-video.zip)
 
 *Probiert aus:* Ersetzt `song.mp3` durch einen eigenen Song, stellt sein `BPM` ein und schreibt einen neuen Effekt für die Partitur (`score`).
 
@@ -703,7 +746,7 @@ Dieses Tutorial verwendet Chrome, aber dasselbe Extension-Format, WebExtensions 
 
 **Browser auf Chromium-Basis** (Microsoft Edge, Brave, Opera, Vivaldi, Arc) nutzen dieselbe Engine wie Chrome. Die Beispielordner laufen dort ohne Änderung: Öffnet ihre Extensions-Seite (zum Beispiel `edge://extensions` oder `brave://extensions`), schaltet den Entwicklermodus ein und ladet den Ordner.
 
-**Firefox** nutzt dasselbe System mit wenigen kleinen Unterschieden. Die Beispiele 01 bis 08 funktionieren so, wie sie sind. Für eine Version, die in beiden Browsern läuft, braucht die Manifest-Datei höchstens drei Ergänzungen:
+**Firefox** nutzt dasselbe System mit wenigen kleinen Unterschieden. Die Beispiele 01 bis 09 funktionieren so, wie sie sind. Für eine Version, die in beiden Browsern läuft, braucht die Manifest-Datei höchstens drei Ergänzungen:
 
 ```json
 "background": {
@@ -718,7 +761,7 @@ Dieses Tutorial verwendet Chrome, aber dasselbe Extension-Format, WebExtensions 
 }
 ```
 
-- `background`: Chrome führt das Background-Script als *Service Worker* aus, Firefox als Script. Stehen beide da, nimmt jeder Browser seine Variante. Das braucht es nur bei Extensions mit Background-Script, wie Beispiel 09.
+- `background`: Chrome führt das Background-Script als *Service Worker* aus, Firefox als Script. Stehen beide da, nimmt jeder Browser seine Variante. Das braucht es nur bei Extensions mit Background-Script, wie Beispiel 10.
 - `id`: ein Name für die Extension in Form einer E-Mail-Adresse. Firefox braucht ihn zum Veröffentlichen; die Adresse muss nicht existieren.
 - `data_collection_permissions`: Firefox verlangt von jeder neuen Extension die Angabe, ob sie persönliche Daten sammelt. Unsere tun das nicht, also: `"none"`.
 
@@ -739,7 +782,7 @@ Einen entpackten Ordner zu laden reicht, um an einer Extension zu arbeiten und s
 3. **Hochladen.** Klickt im Dashboard auf **Add new item** und wählt das Zip.
 4. **Den Eintrag ausfüllen.** Der Tab **Store Listing** verlangt eine Beschreibung, ein Icon, Screenshots und eine Kategorie. Der Tab **Privacy** fragt nach dem *Single Purpose*, dem einen Zweck der Extension, nach einer Begründung für jede verwendete Berechtigung und danach, ob sie Nutzerdaten sammelt.
 5. **Die Sichtbarkeit wählen.** **Public** Extensions lassen sich über die Suche im Store finden. **Unlisted** Extensions können nur Personen mit dem Link installieren, was gut zu studentischen Projekten oder Arbeiten in einer Ausstellung passt. **Private** Extensions sind auf ausgewählte Tester:innen beschränkt.
-6. **Zur Prüfung einreichen.** Google prüft jede Extension vor der Veröffentlichung. Extensions, die auf jeder Website laufen (`"<all_urls>"`, wie in den Beispielen 01 bis 07), werden genauer geprüft und brauchen unter Umständen länger als solche, die auf eine Website (Beispiel 08) oder auf einen Klick (Beispiel 09, das `activeTab` verwendet) beschränkt sind.
+6. **Zur Prüfung einreichen.** Google prüft jede Extension vor der Veröffentlichung. Extensions, die auf jeder Website laufen (`"<all_urls>"`, wie in den Beispielen 01 bis 08), werden genauer geprüft und brauchen unter Umständen länger als solche, die auf eine Website (Beispiel 09) oder auf einen Klick (Beispiel 10, das `activeTab` verwendet) beschränkt sind.
 
 Die Regeln des Stores gelten auch für Kunst. Ben Grossers Instagram Demetricator und AdNauseam (siehe unten) wurden beide aus dem Chrome Web Store entfernt und zirkulierten weiter als Download und in Firefox. Eine Extension braucht den Store nicht, um zu existieren: Die Download-Links auf dieser Seite funktionieren genauso.
 
