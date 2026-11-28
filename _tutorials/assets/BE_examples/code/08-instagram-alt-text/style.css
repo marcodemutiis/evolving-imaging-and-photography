@@ -1,0 +1,15 @@
+/* The label written on top of each Instagram image */
+.alt-text-label {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 9999;
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.75);
+  color: #00ff66;
+  font-family: monospace;
+  font-size: 30px;
+  line-height: 1.4;
+  pointer-events: none; /* clicks and likes still reach Instagram */
+}

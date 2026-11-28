@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "08 Instagram alt text",
+  "version": "1.0",
+  "description": "On Instagram only: writes each image's alt text on top of the image.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.instagram.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}

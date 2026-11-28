@@ -1,0 +1,21 @@
+/*
+  This stylesheet is added to every page you visit (see "matches" in manifest.json).
+  "!important" makes our rule win over the page's own styles.
+*/
+
+html,
+body {
+  background-color: red !important;
+}
+
+/*
+  Many sites paint their own backgrounds on boxes inside the page,
+  so the red only shows at the edges. Remove the comment marks below
+  to make every element see-through, so the red shows everywhere.
+*/
+
+/*
+body * {
+  background-color: transparent !important;
+}
+*/
