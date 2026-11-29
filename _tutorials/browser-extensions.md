@@ -7,7 +7,6 @@ order: 9
 published: true
 ---
 
-<!--examples: https://docs.google.com/document/d/1AKkm0FaDOA_X2KPPjugay778GXnsdFOROzxtuu1Z7Nk/edit?tab=t.0-->
 
 
 <div class="lang-en" markdown="1">
