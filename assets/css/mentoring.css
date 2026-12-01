@@ -1,0 +1,31 @@
+/* Mentoring booking list — inherits the site's fonts and colours */
+.mentoring-slots { margin: 1.5em 0 2.5em; }
+.mentoring-day { margin: 1.6em 0 0.4em; }
+.mentoring-list { list-style: none; margin: 0; padding: 0; }
+.mentoring-slot { border-bottom: 1px solid rgba(127, 127, 127, 0.3); padding: 0.6em 0; }
+.mentoring-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4em 1.2em; }
+.mentoring-time { font-weight: bold; font-variant-numeric: tabular-nums; min-width: 7.5em; }
+.mentoring-location { opacity: 0.75; flex: 1; }
+.mentoring-status { margin-left: auto; opacity: 0.6; }
+.mentoring-slot.is-booked .mentoring-time { opacity: 0.45; font-weight: normal; text-decoration: line-through; }
+
+.mentoring-slots button {
+  font: inherit; color: inherit; background: none; cursor: pointer;
+  border: 1px solid currentColor; border-radius: 3px; padding: 0.25em 0.9em;
+}
+.mentoring-book { margin-left: auto; }
+.mentoring-slots button:disabled { opacity: 0.5; cursor: wait; }
+
+.mentoring-form { display: grid; gap: 0.6em; max-width: 26em; margin: 0.8em 0 0.4em; }
+.mentoring-field { display: grid; gap: 0.2em; font-size: 0.9em; }
+.mentoring-field input {
+  font: inherit; color: inherit; background: transparent;
+  border: 1px solid rgba(127, 127, 127, 0.5); border-radius: 3px; padding: 0.35em 0.5em;
+}
+.mentoring-actions { display: flex; gap: 0.6em; }
+.mentoring-cancel { border-color: transparent !important; text-decoration: underline; }
+
+.mentoring-msg { padding: 0.6em 0.8em; border-left: 3px solid currentColor; }
+.mentoring-msg.is-ok { border-color: #2e8b57; }
+.mentoring-msg.is-error { border-color: #c0392b; }
+.mentoring-note { opacity: 0.75; }
