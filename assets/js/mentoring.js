@@ -102,7 +102,7 @@
       if (s.location) row.appendChild(el('span', 'mentoring-location', s.location));
 
       if (s.booked) {
-        row.appendChild(el('span', 'mentoring-status', t.booked));
+        row.appendChild(el('span', 'mentoring-status', s.firstName || t.booked));
         li.appendChild(row);
       } else {
         var btn = el('button', 'mentoring-book', t.book);

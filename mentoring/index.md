@@ -23,7 +23,7 @@ If you can't make it, please let me know by replying to the confirmation email s
 
 <div class="mentoring-slots" data-lang="en" data-api="{{ mentoring_api }}"></div>
 
-*Your name and email address are stored in a private spreadsheet and are not shown on this page.*
+*Booked slots show your first name. Your surname and email address are stored in a private spreadsheet and are not shown on this page.*
 
 </div>
 
@@ -39,7 +39,7 @@ Falls ihr einen Termin nicht wahrnehmen könnt, antwortet bitte auf die Bestäti
 
 <div class="mentoring-slots" data-lang="de" data-api="{{ mentoring_api }}"></div>
 
-*Name und E-Mail-Adresse werden in einer privaten Tabelle gespeichert und nicht auf dieser Seite angezeigt.*
+*Gebuchte Termine zeigen euren Vornamen. Nachname und E-Mail-Adresse werden in einer privaten Tabelle gespeichert und nicht auf dieser Seite angezeigt.*
 
 </div>
 
