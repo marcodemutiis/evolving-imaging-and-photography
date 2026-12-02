@@ -97,6 +97,9 @@ The experts quoted in the AFP report are sceptical. Timothy Caulfield, a misinfo
 More info about sleepmaxxing: [SRF, 10 vor 10](https://www.srf.ch/play/tv/10-vor-10/video/sleepmaxing-der-neue-social-media-trend-fuer-besseren-schlaf?urn=urn:srf:video:cd47d11f-edda-4b46-b24c-3be77da7545c)
 
 
+### Coralie Hina Gourdon, *Time sensitive Characters*, 2024
+https://milanmachinimafestival.org/vral-screening
+
 ### Top 10 Video Game Lists, [“Get Some Sleep! It's the Top 10 Bed's In Video Game's!”](https://www.youtube.com/watch?v=ZhYFUw0EsFk), 2026
 
 ![Video Game Beds]({{ site.baseurl }}/courses/Bedbound/assets/img/videogamebeds.jpg)
@@ -220,6 +223,9 @@ Die im AFP-Bericht zitierten Expert:innen sind skeptisch. Timothy Caulfield, For
 - **Obsessives Tracking:** Wer sich stark auf Wearables verlässt, kann [Orthosomnie](https://www.facebook.com/watch/?v=1400843235217739) entwickeln, eine ungesunde Angst, keine «perfekten» Schlafdaten zu erreichen. ([Harvard Health](https://www.health.harvard.edu/blog/should-you-be-sleepmaxxing-to-boost-health-and-happiness-202503063090))
 
 Mehr Infos zu Sleepmaxxing: [SRF, 10 vor 10](https://www.srf.ch/play/tv/10-vor-10/video/sleepmaxing-der-neue-social-media-trend-fuer-besseren-schlaf?urn=urn:srf:video:cd47d11f-edda-4b46-b24c-3be77da7545c)
+
+### Coralie Hina Gourdon, *Time sensitive Characters*, 2024
+https://milanmachinimafestival.org/vral-screening
 
 ### Top 10 Video Game Lists, [“Get Some Sleep! It's the Top 10 Bed's In Video Game's!”](https://www.youtube.com/watch?v=ZhYFUw0EsFk), 2026
 
