@@ -13,7 +13,7 @@ published: true
 
 ## Presentations
 
-Upload your assignment to the [shared doc](https://docs.google.com/document/d/16iRfE4wmEdfgtDQ03-WwIJDvqvegzwPMfz8YotXb-Zk/edit?tab=t.ywqnvnlufn).
+Upload your assignment to the [shared doc](https://docs.google.com/document/d/16iRfE4wmEdfgtDQ03-WwIJDvqvegzwPMfz8YotXb-Zk/edit?tab=t.396s6twftucm).
 
 
 ***
@@ -78,7 +78,7 @@ Across these examples, what distinguishes superspreaders from the image decoys e
 
 ## Präsentationen
 
-Ladet eure Aufgabe in das [geteilte Dokument](https://docs.google.com/document/d/16iRfE4wmEdfgtDQ03-WwIJDvqvegzwPMfz8YotXb-Zk/edit?tab=t.ywqnvnlufn) hoch.
+Ladet eure Aufgabe in das [geteilte Dokument](https://docs.google.com/document/d/16iRfE4wmEdfgtDQ03-WwIJDvqvegzwPMfz8YotXb-Zk/edit?tab=t.396s6twftucm) hoch.
 
 
 ***

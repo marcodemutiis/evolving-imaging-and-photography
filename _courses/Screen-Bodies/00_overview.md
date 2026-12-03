@@ -155,57 +155,57 @@ Ich möchte, dass Studierende mit unterschiedlichen Hintergründen und Perspekti
 
 [BKD]
 
-- Franke, Sarah xxvv
+- Franke, Sarah xxvvx
 
-- Höninger Nina vvvv
+- Höninger Nina vvvvv
 
-- Thiemann Felina vvvv
+- Thiemann Felina vvvvv
 
-- Willenbrink Nele vvvv
+- Willenbrink Nele vvvvx
 
-- Le Hong Tuan vxvv
+- Le Hong Tuan vxvvv
 
-- Bröde Julia vxvv
+- Bröde Julia vxvvv
 
-- Wegst Emily vvvv
+- Wegst Emily vvvvv
 
-- Bruckner Mona vvvv
+- Bruckner Mona vvvvv
 
-- Frisch Ursula vvvv
+- Frisch Ursula vvvvv
 
-- Avilov Amalia vvxv
+- Avilov Amalia vvxvv
 
-- Waller Dominique xxvv 
+- Waller Dominique xxvvx 
 
-- Seydel Lotta vvvx
+- Seydel Lotta vvvxv
 
-- Schmelzer Clara vvv
+- Schmelzer Clara vvvv
 
-- Binner Sunari vvvv
+- Binner Sunari vvvvv
 
 [MKD]
 
 - <del>Lickert Michaela v</del>
 
-- Kilic Merve vvvx
+- Kilic Merve vvvxv
 
-- Semmelroggen Stina vvvv
+- Semmelroggen Stina vvvvx
 
-- Dogru Medine vvxx
+- Dogru Medine vvxxv
 
-- Schmitt Alexandra vvxv
+- Schmitt Alexandra vvxvx
 
-- Polat Sümeyre vvvv
+- Polat Sümeyre vvvvx
 
-- Grünewald Janne vvvv
+- Grünewald Janne vvvvv
 
 - <del>Fuchs Giuliana vv</del>
 
-- Späth Tessa vvvv
+- Späth Tessa vvvvv
 
-- Basica Sophie vvvv
+- Basica Sophie vvvvx
 
-- Weber Moritz vvvv
+- Weber Moritz vvvvx
 
 - <del>Weil Sophie</del>
 
