@@ -35,7 +35,7 @@ Moving from representation to circulation, and from human agency to computationa
 | 2.12.2026   | 5. The dress.                      |
 | 9.12.2026   | SUMMARY 			               |
 
->> KLAUSUR: 13.1.2027, 16:30 <<
+KLAUSUR: 13.1.2027, 16:30 <<
 
 <!--: for the animal use the example of the multiple sculputer of the dog and point to this /N or even the shrimp jesus since it's th emain exampe of the paper-> aesthetics of Slop (see Jernej Markelj and Jakko Kemper "If AI slop feels meaningless to interpret, this is because it has little to do with meaning and representations. In this article, we read the aesthetic of AI slop as operational in the sense that its primary aim is not to represent the world but rather to act on it: it functions as a signal aimed at maximizing engagement metrics" https://journals.sagepub.com/doi/full/10.1177/13675494261468647).
 
@@ -213,7 +213,7 @@ Vom Darstellen zum Zirkulieren und von menschlichem Handeln zu computergestützt
 | 2.12.2026   | 5. Das Kleid                       |
 | 9.12.2026   | ZUSAMMENFASSUNG                    |
 
->> KLAUSUR: 13.1.2027, um 16:30 Uhr <<
+KLAUSUR: 13.1.2027, um 16:30 Uhr
 
 ## Bibliografie
 Geoffrey Batchen, “On Post-Photography”, in Afterimage 20, 3, 1992, 17.
