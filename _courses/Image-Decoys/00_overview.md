@@ -30,6 +30,9 @@ Weekly assignments are added to this document: [https://docs.google.com/document
 ## Mid Terms
 The Midterms will offer a chance to present the work in progress: here students are expected to visualise their ideas through prototypes, sketches, experiments, and to submit a plan for the next phase of research, production and presentation of the final work. 
 
+## Werkschau Catalogue
+Please upload a folder with your name and surname [here](https://drive.google.com/drive/folders/1dqU626_w3Wvl3h8l-d-ySE8K0F4e4oiF), and include a text file with project name and short description, as well as 5-8 image files (JPG, PNG, TIFF) before the 16.12.
+
 ## Final Projects
 Final projects must be uploaded as a folder with your name and surname here: [https://drive.google.com/drive/folders/1THJ8BNmZxYhH0W0zSxCpZgf2RA2T0Qgw?usp=drive_link](https://drive.google.com/drive/folders/1THJ8BNmZxYhH0W0zSxCpZgf2RA2T0Qgw?usp=drive_link)
 
@@ -139,6 +142,9 @@ Die wöchentlichen Aufgaben werden in diesem Dokument ergänzt: [https://docs.go
 
 ## Midterms
 Die Midterms (Zwischenpräsentationen) bieten die Gelegenheit, den aktuellen Stand der Arbeit vorzustellen: Die Studierenden visualisieren ihre Ideen anhand von Prototypen, Skizzen und Experimenten und reichen einen Plan für die nächste Phase der Recherche, Produktion und Präsentation der Abschlussarbeit ein.
+
+## Werkschau Catalogue
+Please upload a folder with your name and surname [here](https://drive.google.com/drive/folders/1dqU626_w3Wvl3h8l-d-ySE8K0F4e4oiF), and include a text file with project name and short description, as well as 5-8 image files (JPG, PNG, TIFF) before the 16.12.
 
 ## Abschlussprojekte
 Die Abschlussprojekte müssen als Ordner mit eurem Vor- und Nachnamen hier hochgeladen werden: [https://drive.google.com/drive/folders/1THJ8BNmZxYhH0W0zSxCpZgf2RA2T0Qgw?usp=drive_link](https://drive.google.com/drive/folders/1THJ8BNmZxYhH0W0zSxCpZgf2RA2T0Qgw?usp=drive_link)
