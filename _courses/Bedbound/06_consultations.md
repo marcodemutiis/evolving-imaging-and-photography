@@ -1,7 +1,7 @@
 ---
 layout: lesson
-title: "Consultation"
-title_de: "Sprechstunde"
+title: "Consultations"
+title_de: "Sprechstunden"
 course_id: bedbound
 course_title: "Bedbound"
 course_title_de: "Bedbound"
