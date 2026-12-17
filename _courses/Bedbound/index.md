@@ -28,7 +28,7 @@ Tuesday, <del>9:15–13:45</del> 10:10 – 13:40 + Sprechstunden, L303
 
 The course invites students to engage with these different thematic layers, working with curatorial, artistic and design research as methodologies to investigate the topics. Students will learn through theoretical texts and lectures in class, and will actively exchange with designers and photographers, curators and museum workers. They will produce both written and artistic assignments exploring the themes of the research.
 
-*Bedbound* will result in an exhibition scheduled for Autumn 2027 at Fotomuseum Winterthur, as well as a printed and online publication where selected contributions will be shown.
+*Bedbound* will result in an exhibition scheduled for Autumn 2027 at Fotomuseum Winterthur, as well as an online publication where selected contributions will be shown.
 
 ## Learning Objectives
 Students will learn skills in curatorial, artistic and design research, through lectures and exercises in class, but also through the possibility of working with active professionals in the world of design and photography. They will follow the process of creation of a group exhibition and interact with professional artists and photographers, as well as the work of curators and communication people in the cultural field.
@@ -66,7 +66,7 @@ Dienstag, <del>9:15–13:45 Uhr</del> 10:10 – 13:40 + Sprechstunden - L303
 
 Der Kurs lädt die Studierenden dazu ein, sich mit diesen unterschiedlichen thematischen Ebenen auseinanderzusetzen, wobei kuratorische, künstlerische und gestalterische Recherche als Methoden zur Untersuchung der Themen dienen. Die Studierenden lernen durch theoretische Texte und Vorlesungen im Unterricht und stehen im aktiven Austausch mit Designer:innen und Fotograf:innen, Kurator:innen und Museumsmitarbeitenden. Sie erstellen sowohl schriftliche als auch künstlerische Arbeiten zu den Themen der Recherche.
 
-*Bedbound* mündet in eine für Herbst 2027 geplante Ausstellung im Fotomuseum Winterthur sowie in eine gedruckte und Online-Publikation, in der ausgewählte Beiträge gezeigt werden.
+*Bedbound* mündet in eine für Herbst 2027 geplante Ausstellung im Fotomuseum Winterthur sowie in eine Online-Publikation, in der ausgewählte Beiträge gezeigt werden.
 
 ## Lernziele des Moduls
 Die Studierenden erwerben Fähigkeiten in kuratorischer, künstlerischer und gestalterischer Recherche durch Vorlesungen und Übungen im Unterricht, aber auch durch die Möglichkeit, mit aktiven Fachleuten aus den Bereichen Design und Fotografie zusammenzuarbeiten. Sie begleiten den Entstehungsprozess einer Gruppenausstellung und stehen im Austausch mit professionellen Künstler:innen und Fotograf:innen sowie mit der Arbeit von Kurator:innen und Kommunikationsverantwortlichen im Kulturbereich.
