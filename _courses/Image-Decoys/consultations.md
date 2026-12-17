@@ -5,7 +5,7 @@ title_de: "Sprechstunden"
 course_id: image-decoys
 course_title: "Image Decoys"
 course_title_de: "Image Decoys"
-lesson_number: 6
+lesson_number: 7
 published: true
 ---
 
